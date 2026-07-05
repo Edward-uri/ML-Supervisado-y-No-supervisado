@@ -1,0 +1,19 @@
+# Entorno virtual (incluye el binario de tectonic en .venv/bin)
+.venv/
+
+# Datos: el CSV pesa 418 MB y el parquet se regenera con el notebook 04 (ver README)
+data/
+
+# Material del curso que no forma parte del entregable (rúbricas y criterios)
+docs/
+
+# Reporte: se entrega como PDF por separado, no en el repositorio
+reports/
+
+# Artefactos de Jupyter, Python y macOS
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+
+# Configuración local de herramientas
+.claude/
